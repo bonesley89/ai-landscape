@@ -32,4 +32,4 @@ Personal notes — not rankings, endorsements, or affiliations.
 
 Deep-link a category with `?cat=terminal` (or `ide`, `cloud`, `personal`, `ui`, `models`, `gateways`, `image`, `video`).
 
-Update the page as the landscape moves. Last updated: Aug 2026.
+Update the page as the landscape moves. Last updated: Dec 2026.
